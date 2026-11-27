@@ -1,0 +1,29 @@
+Product Category,Source UOM,Standard UOM,Conversion Factor
+Beverages,Gram,Kilogram,0.001
+Beverages,Kilogram,Kilogram,1.0
+Beverages,Millilitre,Kilogram,0.001
+Beverages,Litre,Kilogram,1.0
+Beverages,Bottle,Kilogram,1.0
+Beverages,Pack,Kilogram,6.0
+Beverages,Case,Kilogram,12.0
+Detergent,Gram,Kilogram,0.001
+Detergent,Kilogram,Kilogram,1.0
+Detergent,Millilitre,Kilogram,0.001
+Detergent,Litre,Kilogram,1.0
+Detergent,Bottle,Kilogram,1.0
+Detergent,Pack,Kilogram,6.0
+Detergent,Case,Kilogram,12.0
+Personal Care,Gram,Kilogram,0.001
+Personal Care,Kilogram,Kilogram,1.0
+Personal Care,Millilitre,Kilogram,0.001
+Personal Care,Litre,Kilogram,1.0
+Personal Care,Bottle,Kilogram,1.0
+Personal Care,Pack,Kilogram,6.0
+Personal Care,Case,Kilogram,12.0
+Dairy,Gram,Kilogram,0.001
+Dairy,Kilogram,Kilogram,1.0
+Dairy,Millilitre,Kilogram,0.001
+Dairy,Litre,Kilogram,1.0
+Dairy,Bottle,Kilogram,1.0
+Dairy,Pack,Kilogram,6.0
+Dairy,Case,Kilogram,12.0
